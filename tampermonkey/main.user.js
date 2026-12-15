@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Bilibili 旧播放页
 // @namespace    MotooriKashin
-// @version      10.13.10-5fed39864912bdc6b5bcc6f81099dbacaaf0a8f4
+// @version      10.14.0-2ff2cae04ef380b7fcb748d65116108749bd3add
 // @description  恢复Bilibili旧版页面，为了那些念旧的人。
 // @author       MotooriKashin, wly5556, FMPeach
 // @homepage     https://github.com/FMPeach/Bilibili-Old
@@ -10930,7 +10930,7 @@ const MODULES = `
       }
     }
   };
-  customElements.get(\`toast-\${"5fed398"}\`) || customElements.define(\`toast-\${"5fed398"}\`, Toast, { extends: "div" });
+  customElements.get(\`toast-\${"2ff2cae"}\`) || customElements.define(\`toast-\${"2ff2cae"}\`, Toast, { extends: "div" });
   var ToastContainer = class extends HTMLElement {
     /** 实际根节点 */
     container;
@@ -11057,7 +11057,7 @@ const MODULES = `
       }
     }
   };
-  customElements.get(\`toast-container-\${"5fed398"}\`) || customElements.define(\`toast-container-\${"5fed398"}\`, ToastContainer);
+  customElements.get(\`toast-container-\${"2ff2cae"}\`) || customElements.define(\`toast-container-\${"2ff2cae"}\`, ToastContainer);
   var toast = new ToastContainer();
 
   // src/core/user.ts
@@ -11130,7 +11130,7 @@ const MODULES = `
       }
     }
   };
-  customElements.get("biliold-entry-5fed398") || customElements.define("bilibili-entry-5fed398", BilioldEntry);
+  customElements.get("biliold-entry-2ff2cae") || customElements.define("bilibili-entry-2ff2cae", BilioldEntry);
 
   // src/core/userstatus.ts
   var userStatus = {
@@ -11419,7 +11419,7 @@ const MODULES = `
       this._button.textContent = v;
     }
   };
-  customElements.get(\`button-\${"5fed398"}\`) || customElements.define(\`button-\${"5fed398"}\`, PushButton);
+  customElements.get(\`button-\${"2ff2cae"}\`) || customElements.define(\`button-\${"2ff2cae"}\`, PushButton);
 
   // src/core/ui/utils/popupbox.ts
   init_tampermonkey();
@@ -11522,7 +11522,7 @@ const MODULES = `
       }
     }
   };
-  customElements.get(\`popupbox-\${"5fed398"}\`) || customElements.define(\`popupbox-\${"5fed398"}\`, PopupBox);
+  customElements.get(\`popupbox-\${"2ff2cae"}\`) || customElements.define(\`popupbox-\${"2ff2cae"}\`, PopupBox);
 
   // src/core/ui/alert.ts
   function alert(msg, title, buttons, fork = false) {
@@ -15534,7 +15534,7 @@ const MODULES = `
       this._container.replaceChildren(this._noData);
     }
   };
-  customElements.get(\`download-\${"5fed398"}\`) || customElements.define(\`download-\${"5fed398"}\`, BilioldDownload);
+  customElements.get(\`download-\${"2ff2cae"}\`) || customElements.define(\`download-\${"2ff2cae"}\`, BilioldDownload);
 
   // src/core/ui/preview-image.ts
   init_tampermonkey();
@@ -15766,7 +15766,7 @@ const MODULES = `
       document.body.style.overflow = "hidden";
     }
   };
-  customElements.get(\`preview-image-\${"5fed398"}\`) || customElements.define(\`preview-image-\${"5fed398"}\`, PreviewImage);
+  customElements.get(\`preview-image-\${"2ff2cae"}\`) || customElements.define(\`preview-image-\${"2ff2cae"}\`, PreviewImage);
 
   // src/core/videolimit.ts
   init_tampermonkey();
@@ -33163,7 +33163,7 @@ const MODULES = `
           debug.error("获取点赞情况失败", e);
         });
       }
-      addCss(".ulike {cursor: pointer;}.ulike svg{vertical-align: middle;margin-right: 10px;transform: translateY(-1px);}", \`ulike\${"5fed398"}\`);
+      addCss(".ulike {cursor: pointer;}.ulike svg{vertical-align: middle;margin-right: 10px;transform: translateY(-1px);}", \`ulike\${"2ff2cae"}\`);
     }
     /** 更新点赞数 */
     get likes() {
@@ -33181,7 +33181,7 @@ const MODULES = `
       this.innerHTML = (this.liked ? like_default : dislike_default) + "点赞 " + unitFormat(this.number);
     }
   };
-  customElements.get(\`like-\${"5fed398"}\`) || customElements.define(\`like-\${"5fed398"}\`, Like, { extends: "span" });
+  customElements.get(\`like-\${"2ff2cae"}\`) || customElements.define(\`like-\${"2ff2cae"}\`, Like, { extends: "span" });
 
   // src/css/uplist.css
   var uplist_default = ".up-info-m .up-card-box {\\r\\n    white-space: nowrap;\\r\\n    overflow: auto;\\r\\n}\\r\\n\\r\\n.up-info-m .up-card {\\r\\n    display: inline-block;\\r\\n    margin-top: 10px;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar img {\\r\\n    cursor: pointer;\\r\\n    width: 40px;\\r\\n    height: 40px;\\r\\n    border-radius: 50%;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar {\\r\\n    position: relative;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar .info-tag {\\r\\n    position: absolute;\\r\\n    background: #fff;\\r\\n    border: 1px solid #fb7299;\\r\\n    border-radius: 2px;\\r\\n    display: inline-block;\\r\\n    font-size: 12px;\\r\\n    color: #fb7299;\\r\\n    padding: 0 3px;\\r\\n    top: -10px;\\r\\n    right: -10px;\\r\\n    white-space: nowrap;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar {\\r\\n    width: 60px;\\r\\n    height: 30px;\\r\\n    display: -ms-flexbox;\\r\\n    display: flex;\\r\\n    -ms-flex-pack: center;\\r\\n    justify-content: center;\\r\\n    -ms-flex-align: start;\\r\\n    align-items: flex-start;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar .name-text {\\r\\n    font-family: PingFangSC-Regular, sans-serif;\\r\\n    line-height: 30px;\\r\\n    color: #222;\\r\\n    word-break: break-all;\\r\\n    overflow: hidden;\\r\\n    text-overflow: ellipsis;\\r\\n    display: -webkit-box;\\r\\n    -webkit-line-clamp: 2;\\r\\n    -webkit-box-orient: vertical;\\r\\n    white-space: nowrap;\\r\\n}\\r\\n\\r\\n.up-info-m .avatar .name-text.is-vip,\\r\\n.up-info-m .avatar .name-text:hover {\\r\\n    color: #fb7299;\\r\\n}\\r\\n\\r\\n.up-info-m .title {\\r\\n    display: block;\\r\\n    font-size: 14px;\\r\\n    margin-right: 80px;\\r\\n    color: #525659;\\r\\n    overflow: hidden;\\r\\n    height: 24px;\\r\\n    font-weight: 400;\\r\\n    padding: 8px 0;\\r\\n}";
@@ -43591,7 +43591,7 @@ const MODULES = `
       }
     }
   };
-  customElements.get(\`desc-\${"5fed398"}\`) || customElements.define(\`desc-\${"5fed398"}\`, Desc);
+  customElements.get(\`desc-\${"2ff2cae"}\`) || customElements.define(\`desc-\${"2ff2cae"}\`, Desc);
 
   // src/core/ui/interface.ts
   init_tampermonkey();
@@ -43669,7 +43669,7 @@ const MODULES = `
       this._value.appendChild(value);
     }
   };
-  customElements.get(\`item-\${"5fed398"}\`) || customElements.define(\`item-\${"5fed398"}\`, SettingItem, { extends: "div" });
+  customElements.get(\`item-\${"2ff2cae"}\`) || customElements.define(\`item-\${"2ff2cae"}\`, SettingItem, { extends: "div" });
 
   // src/core/ui/menu.ts
   init_tampermonkey();
@@ -43703,7 +43703,7 @@ const MODULES = `
       this._card.append(...item);
     }
   };
-  customElements.get(\`item-container-\${"5fed398"}\`) || customElements.define(\`item-container-\${"5fed398"}\`, ItemContainer, { extends: "div" });
+  customElements.get(\`item-container-\${"2ff2cae"}\`) || customElements.define(\`item-container-\${"2ff2cae"}\`, ItemContainer, { extends: "div" });
 
   // src/core/ui/menu.ts
   var Menuitem = class extends HTMLDivElement {
@@ -43763,7 +43763,7 @@ const MODULES = `
       return this.container;
     }
   };
-  customElements.get(\`menuitem-\${"5fed398"}\`) || customElements.define(\`menuitem-\${"5fed398"}\`, Menuitem, { extends: "div" });
+  customElements.get(\`menuitem-\${"2ff2cae"}\`) || customElements.define(\`menuitem-\${"2ff2cae"}\`, Menuitem, { extends: "div" });
 
   // src/core/ui/utils/checkbox.ts
   init_tampermonkey();
@@ -43852,7 +43852,7 @@ const MODULES = `
       Object.entries(value).forEach((d) => this[d[0]] = d[1]);
     }
   };
-  customElements.get(\`checkbox-\${"5fed398"}\`) || customElements.define(\`checkbox-\${"5fed398"}\`, CheckBox);
+  customElements.get(\`checkbox-\${"2ff2cae"}\`) || customElements.define(\`checkbox-\${"2ff2cae"}\`, CheckBox);
   var CheckBoxs = class extends HTMLDivElement {
     \$value = [];
     checkboxs = {};
@@ -43903,7 +43903,7 @@ const MODULES = `
       });
     }
   };
-  customElements.get(\`checkboxs-\${"5fed398"}\`) || customElements.define(\`checkboxs-\${"5fed398"}\`, CheckBoxs, { extends: "div" });
+  customElements.get(\`checkboxs-\${"2ff2cae"}\`) || customElements.define(\`checkboxs-\${"2ff2cae"}\`, CheckBoxs, { extends: "div" });
 
   // src/core/ui/utils/input.ts
   init_tampermonkey();
@@ -43979,7 +43979,7 @@ const MODULES = `
       Object.entries(value).forEach((d) => this[d[0]] = d[1]);
     }
   };
-  customElements.get(\`input-\${"5fed398"}\`) || customElements.define(\`input-\${"5fed398"}\`, InputArea);
+  customElements.get(\`input-\${"2ff2cae"}\`) || customElements.define(\`input-\${"2ff2cae"}\`, InputArea);
 
   // src/core/ui/utils/select.ts
   init_tampermonkey();
@@ -44046,7 +44046,7 @@ const MODULES = `
       Object.entries(value).forEach((d) => this[d[0]] = d[1]);
     }
   };
-  customElements.get(\`select-\${"5fed398"}\`) || customElements.define(\`select-\${"5fed398"}\`, SelectMenu);
+  customElements.get(\`select-\${"2ff2cae"}\`) || customElements.define(\`select-\${"2ff2cae"}\`, SelectMenu);
 
   // src/core/ui/utils/slider.ts
   init_tampermonkey();
@@ -44210,7 +44210,7 @@ const MODULES = `
       Object.entries(value).forEach((d) => this[d[0]] = d[1]);
     }
   };
-  customElements.get(\`slider-\${"5fed398"}\`) || customElements.define(\`slider-\${"5fed398"}\`, SliderBlock);
+  customElements.get(\`slider-\${"2ff2cae"}\`) || customElements.define(\`slider-\${"2ff2cae"}\`, SliderBlock);
 
   // src/core/ui/utils/switch.ts
   init_tampermonkey();
@@ -44259,7 +44259,7 @@ const MODULES = `
       return this;
     }
   };
-  customElements.get(\`switch-\${"5fed398"}\`) || customElements.define(\`switch-\${"5fed398"}\`, SwitchButton);
+  customElements.get(\`switch-\${"2ff2cae"}\`) || customElements.define(\`switch-\${"2ff2cae"}\`, SwitchButton);
 
   // src/core/ui.ts
   var Menus = {
